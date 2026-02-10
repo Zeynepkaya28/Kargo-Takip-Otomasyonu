@@ -1,0 +1,549 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\zeynepkaya\\source\\repos\\kargo\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{863F85ED-21B3-4886-8E8E-1C5B7F75D872}|kargo\\kargo.csproj|c:\\users\\zeynepkaya\\source\\repos\\kargo\\kargo\\cargotracking.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{863F85ED-21B3-4886-8E8E-1C5B7F75D872}|kargo\\kargo.csproj|solutionrelative:kargo\\cargotracking.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{863F85ED-21B3-4886-8E8E-1C5B7F75D872}|kargo\\kargo.csproj|C:\\Users\\zeynepkaya\\source\\repos\\kargo\\kargo\\customerform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{863F85ED-21B3-4886-8E8E-1C5B7F75D872}|kargo\\kargo.csproj|solutionrelative:kargo\\customerform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{863F85ED-21B3-4886-8E8E-1C5B7F75D872}|kargo\\kargo.csproj|C:\\Users\\zeynepkaya\\source\\repos\\kargo\\kargo\\cargotracking.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{863F85ED-21B3-4886-8E8E-1C5B7F75D872}|kargo\\kargo.csproj|solutionrelative:kargo\\cargotracking.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{863F85ED-21B3-4886-8E8E-1C5B7F75D872}|kargo\\kargo.csproj|C:\\Users\\zeynepkaya\\source\\repos\\kargo\\kargo\\courier.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{863F85ED-21B3-4886-8E8E-1C5B7F75D872}|kargo\\kargo.csproj|solutionrelative:kargo\\courier.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{863F85ED-21B3-4886-8E8E-1C5B7F75D872}|kargo\\kargo.csproj|C:\\Users\\zeynepkaya\\source\\repos\\kargo\\kargo\\signuppages.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{863F85ED-21B3-4886-8E8E-1C5B7F75D872}|kargo\\kargo.csproj|solutionrelative:kargo\\signuppages.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{863F85ED-21B3-4886-8E8E-1C5B7F75D872}|kargo\\kargo.csproj|C:\\Users\\zeynepkaya\\source\\repos\\kargo\\kargo\\signuppages.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{863F85ED-21B3-4886-8E8E-1C5B7F75D872}|kargo\\kargo.csproj|solutionrelative:kargo\\signuppages.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{863F85ED-21B3-4886-8E8E-1C5B7F75D872}|kargo\\kargo.csproj|C:\\Users\\zeynepkaya\\source\\repos\\kargo\\kargo\\language.resx||{81828910-B8B3-4D2B-99A3-067027C180C1}",
+      "RelativeMoniker": "D:0:0:{863F85ED-21B3-4886-8E8E-1C5B7F75D872}|kargo\\kargo.csproj|solutionrelative:kargo\\language.resx||{81828910-B8B3-4D2B-99A3-067027C180C1}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{863F85ED-21B3-4886-8E8E-1C5B7F75D872}|kargo\\kargo.csproj|C:\\Users\\zeynepkaya\\source\\repos\\kargo\\kargo\\cargotracking.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{863F85ED-21B3-4886-8E8E-1C5B7F75D872}|kargo\\kargo.csproj|solutionrelative:kargo\\cargotracking.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{863F85ED-21B3-4886-8E8E-1C5B7F75D872}|kargo\\kargo.csproj|C:\\Users\\zeynepkaya\\source\\repos\\kargo\\kargo\\profileinfo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{863F85ED-21B3-4886-8E8E-1C5B7F75D872}|kargo\\kargo.csproj|solutionrelative:kargo\\profileinfo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{863F85ED-21B3-4886-8E8E-1C5B7F75D872}|kargo\\kargo.csproj|C:\\Users\\zeynepkaya\\source\\repos\\kargo\\kargo\\profileinfo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{863F85ED-21B3-4886-8E8E-1C5B7F75D872}|kargo\\kargo.csproj|solutionrelative:kargo\\profileinfo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{863F85ED-21B3-4886-8E8E-1C5B7F75D872}|kargo\\kargo.csproj|C:\\Users\\zeynepkaya\\source\\repos\\kargo\\kargo\\profilbilgi.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{863F85ED-21B3-4886-8E8E-1C5B7F75D872}|kargo\\kargo.csproj|solutionrelative:kargo\\profilbilgi.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{863F85ED-21B3-4886-8E8E-1C5B7F75D872}|kargo\\kargo.csproj|C:\\Users\\zeynepkaya\\source\\repos\\kargo\\kargo\\profilbilgi.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{863F85ED-21B3-4886-8E8E-1C5B7F75D872}|kargo\\kargo.csproj|solutionrelative:kargo\\profilbilgi.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{863F85ED-21B3-4886-8E8E-1C5B7F75D872}|kargo\\kargo.csproj|C:\\Users\\zeynepkaya\\source\\repos\\kargo\\kargo\\loginpage.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{863F85ED-21B3-4886-8E8E-1C5B7F75D872}|kargo\\kargo.csproj|solutionrelative:kargo\\loginpage.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{863F85ED-21B3-4886-8E8E-1C5B7F75D872}|kargo\\kargo.csproj|C:\\Users\\zeynepkaya\\source\\repos\\kargo\\kargo\\loginpage.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{863F85ED-21B3-4886-8E8E-1C5B7F75D872}|kargo\\kargo.csproj|solutionrelative:kargo\\loginpage.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{863F85ED-21B3-4886-8E8E-1C5B7F75D872}|kargo\\kargo.csproj|C:\\Users\\zeynepkaya\\source\\repos\\kargo\\kargo\\kargoteslimbilgi.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{863F85ED-21B3-4886-8E8E-1C5B7F75D872}|kargo\\kargo.csproj|solutionrelative:kargo\\kargoteslimbilgi.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{863F85ED-21B3-4886-8E8E-1C5B7F75D872}|kargo\\kargo.csproj|C:\\Users\\zeynepkaya\\source\\repos\\kargo\\kargo\\kargoteslimbilgi.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{863F85ED-21B3-4886-8E8E-1C5B7F75D872}|kargo\\kargo.csproj|solutionrelative:kargo\\kargoteslimbilgi.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{863F85ED-21B3-4886-8E8E-1C5B7F75D872}|kargo\\kargo.csproj|C:\\Users\\zeynepkaya\\source\\repos\\kargo\\kargo\\iletisimbilgidegistir.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{863F85ED-21B3-4886-8E8E-1C5B7F75D872}|kargo\\kargo.csproj|solutionrelative:kargo\\iletisimbilgidegistir.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{863F85ED-21B3-4886-8E8E-1C5B7F75D872}|kargo\\kargo.csproj|C:\\Users\\zeynepkaya\\source\\repos\\kargo\\kargo\\iletisimbilgidegistir.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{863F85ED-21B3-4886-8E8E-1C5B7F75D872}|kargo\\kargo.csproj|solutionrelative:kargo\\iletisimbilgidegistir.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{863F85ED-21B3-4886-8E8E-1C5B7F75D872}|kargo\\kargo.csproj|C:\\Users\\zeynepkaya\\source\\repos\\kargo\\kargo\\gecmiskargolarim.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{863F85ED-21B3-4886-8E8E-1C5B7F75D872}|kargo\\kargo.csproj|solutionrelative:kargo\\gecmiskargolarim.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{863F85ED-21B3-4886-8E8E-1C5B7F75D872}|kargo\\kargo.csproj|C:\\Users\\zeynepkaya\\source\\repos\\kargo\\kargo\\employeecourier.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{863F85ED-21B3-4886-8E8E-1C5B7F75D872}|kargo\\kargo.csproj|solutionrelative:kargo\\employeecourier.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{863F85ED-21B3-4886-8E8E-1C5B7F75D872}|kargo\\kargo.csproj|C:\\Users\\zeynepkaya\\source\\repos\\kargo\\kargo\\employeecourier.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{863F85ED-21B3-4886-8E8E-1C5B7F75D872}|kargo\\kargo.csproj|solutionrelative:kargo\\employeecourier.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{863F85ED-21B3-4886-8E8E-1C5B7F75D872}|kargo\\kargo.csproj|C:\\Users\\zeynepkaya\\source\\repos\\kargo\\kargo\\employee.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{863F85ED-21B3-4886-8E8E-1C5B7F75D872}|kargo\\kargo.csproj|solutionrelative:kargo\\employee.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{863F85ED-21B3-4886-8E8E-1C5B7F75D872}|kargo\\kargo.csproj|C:\\Users\\zeynepkaya\\source\\repos\\kargo\\kargo\\employee.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{863F85ED-21B3-4886-8E8E-1C5B7F75D872}|kargo\\kargo.csproj|solutionrelative:kargo\\employee.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{863F85ED-21B3-4886-8E8E-1C5B7F75D872}|kargo\\kargo.csproj|C:\\Users\\zeynepkaya\\source\\repos\\kargo\\kargo\\courier.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{863F85ED-21B3-4886-8E8E-1C5B7F75D872}|kargo\\kargo.csproj|solutionrelative:kargo\\courier.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{863F85ED-21B3-4886-8E8E-1C5B7F75D872}|kargo\\kargo.csproj|C:\\Users\\zeynepkaya\\source\\repos\\kargo\\kargo\\sifredegistir1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{863F85ED-21B3-4886-8E8E-1C5B7F75D872}|kargo\\kargo.csproj|solutionrelative:kargo\\sifredegistir1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{863F85ED-21B3-4886-8E8E-1C5B7F75D872}|kargo\\kargo.csproj|C:\\Users\\zeynepkaya\\source\\repos\\kargo\\kargo\\sifredegistir1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{863F85ED-21B3-4886-8E8E-1C5B7F75D872}|kargo\\kargo.csproj|solutionrelative:kargo\\sifredegistir1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{863F85ED-21B3-4886-8E8E-1C5B7F75D872}|kargo\\kargo.csproj|C:\\Users\\zeynepkaya\\source\\repos\\kargo\\kargo\\customerform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{863F85ED-21B3-4886-8E8E-1C5B7F75D872}|kargo\\kargo.csproj|solutionrelative:kargo\\customerform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{863F85ED-21B3-4886-8E8E-1C5B7F75D872}|kargo\\kargo.csproj|C:\\Users\\zeynepkaya\\source\\repos\\kargo\\kargo\\puanform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{863F85ED-21B3-4886-8E8E-1C5B7F75D872}|kargo\\kargo.csproj|solutionrelative:kargo\\puanform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{863F85ED-21B3-4886-8E8E-1C5B7F75D872}|kargo\\kargo.csproj|C:\\Users\\zeynepkaya\\source\\repos\\kargo\\kargo\\puanform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{863F85ED-21B3-4886-8E8E-1C5B7F75D872}|kargo\\kargo.csproj|solutionrelative:kargo\\puanform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{863F85ED-21B3-4886-8E8E-1C5B7F75D872}|kargo\\kargo.csproj|C:\\Users\\zeynepkaya\\source\\repos\\kargo\\kargo\\gecmiskargolarim.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{863F85ED-21B3-4886-8E8E-1C5B7F75D872}|kargo\\kargo.csproj|solutionrelative:kargo\\gecmiskargolarim.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{863F85ED-21B3-4886-8E8E-1C5B7F75D872}|kargo\\kargo.csproj|C:\\Users\\zeynepkaya\\source\\repos\\kargo\\kargo\\sifredegistir2.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{863F85ED-21B3-4886-8E8E-1C5B7F75D872}|kargo\\kargo.csproj|solutionrelative:kargo\\sifredegistir2.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{863F85ED-21B3-4886-8E8E-1C5B7F75D872}|kargo\\kargo.csproj|C:\\Users\\zeynepkaya\\source\\repos\\kargo\\kargo\\whereismypackage.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{863F85ED-21B3-4886-8E8E-1C5B7F75D872}|kargo\\kargo.csproj|solutionrelative:kargo\\whereismypackage.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{863F85ED-21B3-4886-8E8E-1C5B7F75D872}|kargo\\kargo.csproj|C:\\Users\\zeynepkaya\\source\\repos\\kargo\\kargo\\whereismypackage.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{863F85ED-21B3-4886-8E8E-1C5B7F75D872}|kargo\\kargo.csproj|solutionrelative:kargo\\whereismypackage.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{863F85ED-21B3-4886-8E8E-1C5B7F75D872}|kargo\\kargo.csproj|C:\\Users\\zeynepkaya\\source\\repos\\kargo\\kargo\\whereismypackage.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{863F85ED-21B3-4886-8E8E-1C5B7F75D872}|kargo\\kargo.csproj|solutionrelative:kargo\\whereismypackage.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 3,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "CargoTracking.cs [Tasar\u0131m]",
+              "DocumentMoniker": "C:\\Users\\zeynepkaya\\source\\repos\\kargo\\kargo\\CargoTracking.cs",
+              "RelativeDocumentMoniker": "kargo\\CargoTracking.cs",
+              "ToolTip": "C:\\Users\\zeynepkaya\\source\\repos\\kargo\\kargo\\CargoTracking.cs [Tasar\u0131m]",
+              "RelativeToolTip": "kargo\\CargoTracking.cs [Tasar\u0131m]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-07T00:39:39.113Z",
+              "EditorCaption": " [Tasar\u0131m]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "courier.cs [Tasar\u0131m]",
+              "DocumentMoniker": "C:\\Users\\zeynepkaya\\source\\repos\\kargo\\kargo\\courier.cs",
+              "RelativeDocumentMoniker": "kargo\\courier.cs",
+              "ToolTip": "C:\\Users\\zeynepkaya\\source\\repos\\kargo\\kargo\\courier.cs [Tasar\u0131m]",
+              "RelativeToolTip": "kargo\\courier.cs [Tasar\u0131m]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-07T00:47:14.802Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "CustomerForm.cs [Tasar\u0131m]",
+              "DocumentMoniker": "C:\\Users\\zeynepkaya\\source\\repos\\kargo\\kargo\\CustomerForm.cs",
+              "RelativeDocumentMoniker": "kargo\\CustomerForm.cs",
+              "ToolTip": "C:\\Users\\zeynepkaya\\source\\repos\\kargo\\kargo\\CustomerForm.cs [Tasar\u0131m]",
+              "RelativeToolTip": "kargo\\CustomerForm.cs [Tasar\u0131m]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-06T22:54:53.898Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "CargoTracking.cs",
+              "DocumentMoniker": "C:\\Users\\zeynepkaya\\source\\repos\\kargo\\kargo\\CargoTracking.cs",
+              "RelativeDocumentMoniker": "kargo\\CargoTracking.cs",
+              "ToolTip": "C:\\Users\\zeynepkaya\\source\\repos\\kargo\\kargo\\CargoTracking.cs",
+              "RelativeToolTip": "kargo\\CargoTracking.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAFYAAAAiAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-06T21:11:26.581Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Language.resx",
+              "DocumentMoniker": "C:\\Users\\zeynepkaya\\source\\repos\\kargo\\kargo\\Language.resx",
+              "RelativeDocumentMoniker": "kargo\\Language.resx",
+              "ToolTip": "C:\\Users\\zeynepkaya\\source\\repos\\kargo\\kargo\\Language.resx",
+              "RelativeToolTip": "kargo\\Language.resx",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001005|",
+              "WhenOpened": "2026-01-07T00:44:38.044Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "SignUpPages.cs [Tasar\u0131m]",
+              "DocumentMoniker": "C:\\Users\\zeynepkaya\\source\\repos\\kargo\\kargo\\SignUpPages.cs",
+              "RelativeDocumentMoniker": "kargo\\SignUpPages.cs",
+              "ToolTip": "C:\\Users\\zeynepkaya\\source\\repos\\kargo\\kargo\\SignUpPages.cs [Tasar\u0131m]",
+              "RelativeToolTip": "kargo\\SignUpPages.cs [Tasar\u0131m]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-06T21:09:18.413Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "SignUpPages.cs",
+              "DocumentMoniker": "C:\\Users\\zeynepkaya\\source\\repos\\kargo\\kargo\\SignUpPages.cs",
+              "RelativeDocumentMoniker": "kargo\\SignUpPages.cs",
+              "ToolTip": "C:\\Users\\zeynepkaya\\source\\repos\\kargo\\kargo\\SignUpPages.cs",
+              "RelativeToolTip": "kargo\\SignUpPages.cs",
+              "ViewState": "AgIAACMAAAAAAAAAAADgvyEAAAAtAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-06T21:09:37.019Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "CargoTracking.Designer.cs",
+              "DocumentMoniker": "C:\\Users\\zeynepkaya\\source\\repos\\kargo\\kargo\\CargoTracking.Designer.cs",
+              "RelativeDocumentMoniker": "kargo\\CargoTracking.Designer.cs",
+              "ToolTip": "C:\\Users\\zeynepkaya\\source\\repos\\kargo\\kargo\\CargoTracking.Designer.cs",
+              "RelativeToolTip": "kargo\\CargoTracking.Designer.cs",
+              "ViewState": "AgIAACgBAAAAAAAAAAASwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-07T01:18:19.288Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "profileInfo.cs",
+              "DocumentMoniker": "C:\\Users\\zeynepkaya\\source\\repos\\kargo\\kargo\\profileInfo.cs",
+              "RelativeDocumentMoniker": "kargo\\profileInfo.cs",
+              "ToolTip": "C:\\Users\\zeynepkaya\\source\\repos\\kargo\\kargo\\profileInfo.cs",
+              "RelativeToolTip": "kargo\\profileInfo.cs",
+              "ViewState": "AgIAAAQAAAAAAAAAAAASwBcAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-06T21:14:25.925Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "profileInfo.cs [Tasar\u0131m]",
+              "DocumentMoniker": "C:\\Users\\zeynepkaya\\source\\repos\\kargo\\kargo\\profileInfo.cs",
+              "RelativeDocumentMoniker": "kargo\\profileInfo.cs",
+              "ToolTip": "C:\\Users\\zeynepkaya\\source\\repos\\kargo\\kargo\\profileInfo.cs [Tasar\u0131m]",
+              "RelativeToolTip": "kargo\\profileInfo.cs [Tasar\u0131m]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-06T21:13:30.157Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "profilBilgi.cs",
+              "DocumentMoniker": "C:\\Users\\zeynepkaya\\source\\repos\\kargo\\kargo\\profilBilgi.cs",
+              "RelativeDocumentMoniker": "kargo\\profilBilgi.cs",
+              "ToolTip": "C:\\Users\\zeynepkaya\\source\\repos\\kargo\\kargo\\profilBilgi.cs",
+              "RelativeToolTip": "kargo\\profilBilgi.cs",
+              "ViewState": "AgIAAAcAAAAAAAAAAADgvzEAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-06T21:13:43.057Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "profilBilgi.cs [Tasar\u0131m]",
+              "DocumentMoniker": "C:\\Users\\zeynepkaya\\source\\repos\\kargo\\kargo\\profilBilgi.cs",
+              "RelativeDocumentMoniker": "kargo\\profilBilgi.cs",
+              "ToolTip": "C:\\Users\\zeynepkaya\\source\\repos\\kargo\\kargo\\profilBilgi.cs [Tasar\u0131m]",
+              "RelativeToolTip": "kargo\\profilBilgi.cs [Tasar\u0131m]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-06T21:13:28.718Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "LoginPage.cs",
+              "DocumentMoniker": "C:\\Users\\zeynepkaya\\source\\repos\\kargo\\kargo\\LoginPage.cs",
+              "RelativeDocumentMoniker": "kargo\\LoginPage.cs",
+              "ToolTip": "C:\\Users\\zeynepkaya\\source\\repos\\kargo\\kargo\\LoginPage.cs",
+              "RelativeToolTip": "kargo\\LoginPage.cs",
+              "ViewState": "AgIAAAwAAAAAAAAAAADgv1EAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-07T00:48:12.169Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "LoginPage.cs [Tasar\u0131m]",
+              "DocumentMoniker": "C:\\Users\\zeynepkaya\\source\\repos\\kargo\\kargo\\LoginPage.cs",
+              "RelativeDocumentMoniker": "kargo\\LoginPage.cs",
+              "ToolTip": "C:\\Users\\zeynepkaya\\source\\repos\\kargo\\kargo\\LoginPage.cs [Tasar\u0131m]",
+              "RelativeToolTip": "kargo\\LoginPage.cs [Tasar\u0131m]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-07T00:48:09.175Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "kargoteslimbilgi.cs [Tasar\u0131m]",
+              "DocumentMoniker": "C:\\Users\\zeynepkaya\\source\\repos\\kargo\\kargo\\kargoteslimbilgi.cs",
+              "RelativeDocumentMoniker": "kargo\\kargoteslimbilgi.cs",
+              "ToolTip": "C:\\Users\\zeynepkaya\\source\\repos\\kargo\\kargo\\kargoteslimbilgi.cs [Tasar\u0131m]",
+              "RelativeToolTip": "kargo\\kargoteslimbilgi.cs [Tasar\u0131m]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-07T00:48:00.996Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "iletisimbilgidegistir.cs",
+              "DocumentMoniker": "C:\\Users\\zeynepkaya\\source\\repos\\kargo\\kargo\\iletisimbilgidegistir.cs",
+              "RelativeDocumentMoniker": "kargo\\iletisimbilgidegistir.cs",
+              "ToolTip": "C:\\Users\\zeynepkaya\\source\\repos\\kargo\\kargo\\iletisimbilgidegistir.cs",
+              "RelativeToolTip": "kargo\\iletisimbilgidegistir.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAFIAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-07T00:47:52.029Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "employeecourier.cs",
+              "DocumentMoniker": "C:\\Users\\zeynepkaya\\source\\repos\\kargo\\kargo\\employeecourier.cs",
+              "RelativeDocumentMoniker": "kargo\\employeecourier.cs",
+              "ToolTip": "C:\\Users\\zeynepkaya\\source\\repos\\kargo\\kargo\\employeecourier.cs",
+              "RelativeToolTip": "kargo\\employeecourier.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACAAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-06T21:10:47.299Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "kargoteslimbilgi.cs",
+              "DocumentMoniker": "C:\\Users\\zeynepkaya\\source\\repos\\kargo\\kargo\\kargoteslimbilgi.cs",
+              "RelativeDocumentMoniker": "kargo\\kargoteslimbilgi.cs",
+              "ToolTip": "C:\\Users\\zeynepkaya\\source\\repos\\kargo\\kargo\\kargoteslimbilgi.cs",
+              "RelativeToolTip": "kargo\\kargoteslimbilgi.cs",
+              "ViewState": "AgIAABYAAAAAAAAAAAAvwCcAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-06T23:57:32.992Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "employeecourier.cs [Tasar\u0131m]",
+              "DocumentMoniker": "C:\\Users\\zeynepkaya\\source\\repos\\kargo\\kargo\\employeecourier.cs",
+              "RelativeDocumentMoniker": "kargo\\employeecourier.cs",
+              "ToolTip": "C:\\Users\\zeynepkaya\\source\\repos\\kargo\\kargo\\employeecourier.cs [Tasar\u0131m]",
+              "RelativeToolTip": "kargo\\employeecourier.cs [Tasar\u0131m]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-06T21:10:29.933Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "gecmiskargolarim.cs [Tasar\u0131m]",
+              "DocumentMoniker": "C:\\Users\\zeynepkaya\\source\\repos\\kargo\\kargo\\gecmiskargolarim.cs",
+              "RelativeDocumentMoniker": "kargo\\gecmiskargolarim.cs",
+              "ToolTip": "C:\\Users\\zeynepkaya\\source\\repos\\kargo\\kargo\\gecmiskargolarim.cs [Tasar\u0131m]",
+              "RelativeToolTip": "kargo\\gecmiskargolarim.cs [Tasar\u0131m]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-06T21:15:10.203Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "iletisimbilgidegistir.cs [Tasar\u0131m]",
+              "DocumentMoniker": "C:\\Users\\zeynepkaya\\source\\repos\\kargo\\kargo\\iletisimbilgidegistir.cs",
+              "RelativeDocumentMoniker": "kargo\\iletisimbilgidegistir.cs",
+              "ToolTip": "C:\\Users\\zeynepkaya\\source\\repos\\kargo\\kargo\\iletisimbilgidegistir.cs [Tasar\u0131m]",
+              "RelativeToolTip": "kargo\\iletisimbilgidegistir.cs [Tasar\u0131m]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-06T21:15:12.429Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "employee.cs",
+              "DocumentMoniker": "C:\\Users\\zeynepkaya\\source\\repos\\kargo\\kargo\\employee.cs",
+              "RelativeDocumentMoniker": "kargo\\employee.cs",
+              "ToolTip": "C:\\Users\\zeynepkaya\\source\\repos\\kargo\\kargo\\employee.cs",
+              "RelativeToolTip": "kargo\\employee.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-07T00:36:40.445Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "employee.cs [Tasar\u0131m]",
+              "DocumentMoniker": "C:\\Users\\zeynepkaya\\source\\repos\\kargo\\kargo\\employee.cs",
+              "RelativeDocumentMoniker": "kargo\\employee.cs",
+              "ToolTip": "C:\\Users\\zeynepkaya\\source\\repos\\kargo\\kargo\\employee.cs [Tasar\u0131m]",
+              "RelativeToolTip": "kargo\\employee.cs [Tasar\u0131m]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-06T21:09:22.512Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "courier.cs",
+              "DocumentMoniker": "C:\\Users\\zeynepkaya\\source\\repos\\kargo\\kargo\\courier.cs",
+              "RelativeDocumentMoniker": "kargo\\courier.cs",
+              "ToolTip": "C:\\Users\\zeynepkaya\\source\\repos\\kargo\\kargo\\courier.cs",
+              "RelativeToolTip": "kargo\\courier.cs",
+              "ViewState": "AgIAABIAAAAAAAAAAADgvzIAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-07T00:47:17.274Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 29,
+              "Title": "gecmiskargolarim.cs",
+              "DocumentMoniker": "C:\\Users\\zeynepkaya\\source\\repos\\kargo\\kargo\\gecmiskargolarim.cs",
+              "RelativeDocumentMoniker": "kargo\\gecmiskargolarim.cs",
+              "ToolTip": "C:\\Users\\zeynepkaya\\source\\repos\\kargo\\kargo\\gecmiskargolarim.cs",
+              "RelativeToolTip": "kargo\\gecmiskargolarim.cs",
+              "ViewState": "AgIAAGYAAAAAAAAAAAAEwIMAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-06T22:38:45.937Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "PuanForm.cs",
+              "DocumentMoniker": "C:\\Users\\zeynepkaya\\source\\repos\\kargo\\kargo\\PuanForm.cs",
+              "RelativeDocumentMoniker": "kargo\\PuanForm.cs",
+              "ToolTip": "C:\\Users\\zeynepkaya\\source\\repos\\kargo\\kargo\\PuanForm.cs",
+              "RelativeToolTip": "kargo\\PuanForm.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAHYAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-06T22:41:15.577Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "CustomerForm.cs",
+              "DocumentMoniker": "C:\\Users\\zeynepkaya\\source\\repos\\kargo\\kargo\\CustomerForm.cs",
+              "RelativeDocumentMoniker": "kargo\\CustomerForm.cs",
+              "ToolTip": "C:\\Users\\zeynepkaya\\source\\repos\\kargo\\kargo\\CustomerForm.cs",
+              "RelativeToolTip": "kargo\\CustomerForm.cs",
+              "ViewState": "AgIAAIAAAAAAAAAAAAAvwGMAAAAGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-06T22:55:21.095Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "SifreDegistir1.cs",
+              "DocumentMoniker": "C:\\Users\\zeynepkaya\\source\\repos\\kargo\\kargo\\SifreDegistir1.cs",
+              "RelativeDocumentMoniker": "kargo\\SifreDegistir1.cs",
+              "ToolTip": "C:\\Users\\zeynepkaya\\source\\repos\\kargo\\kargo\\SifreDegistir1.cs",
+              "RelativeToolTip": "kargo\\SifreDegistir1.cs",
+              "ViewState": "AgIAADQAAAAAAAAAAAAEwEIAAABGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-06T22:58:24.982Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "SifreDegistir1.cs [Tasar\u0131m]",
+              "DocumentMoniker": "C:\\Users\\zeynepkaya\\source\\repos\\kargo\\kargo\\SifreDegistir1.cs",
+              "RelativeDocumentMoniker": "kargo\\SifreDegistir1.cs",
+              "ToolTip": "C:\\Users\\zeynepkaya\\source\\repos\\kargo\\kargo\\SifreDegistir1.cs [Tasar\u0131m]",
+              "RelativeToolTip": "kargo\\SifreDegistir1.cs [Tasar\u0131m]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-06T21:13:24.033Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 28,
+              "Title": "PuanForm.cs [Tasar\u0131m]",
+              "DocumentMoniker": "C:\\Users\\zeynepkaya\\source\\repos\\kargo\\kargo\\PuanForm.cs",
+              "RelativeDocumentMoniker": "kargo\\PuanForm.cs",
+              "ToolTip": "C:\\Users\\zeynepkaya\\source\\repos\\kargo\\kargo\\PuanForm.cs [Tasar\u0131m]",
+              "RelativeToolTip": "kargo\\PuanForm.cs [Tasar\u0131m]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-06T21:15:16.231Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 30,
+              "Title": "SifreDegistir2.cs [Tasar\u0131m]",
+              "DocumentMoniker": "C:\\Users\\zeynepkaya\\source\\repos\\kargo\\kargo\\SifreDegistir2.cs",
+              "RelativeDocumentMoniker": "kargo\\SifreDegistir2.cs",
+              "ToolTip": "C:\\Users\\zeynepkaya\\source\\repos\\kargo\\kargo\\SifreDegistir2.cs [Tasar\u0131m]",
+              "RelativeToolTip": "kargo\\SifreDegistir2.cs [Tasar\u0131m]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-06T21:15:19.676Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 32,
+              "Title": "whereismypackage.Designer.cs",
+              "DocumentMoniker": "C:\\Users\\zeynepkaya\\source\\repos\\kargo\\kargo\\whereismypackage.Designer.cs",
+              "RelativeDocumentMoniker": "kargo\\whereismypackage.Designer.cs",
+              "ToolTip": "C:\\Users\\zeynepkaya\\source\\repos\\kargo\\kargo\\whereismypackage.Designer.cs",
+              "RelativeToolTip": "kargo\\whereismypackage.Designer.cs",
+              "ViewState": "AgIAADEBAAAAAAAAAAASwEsBAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-06T21:11:51.993Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 31,
+              "Title": "whereismypackage.cs",
+              "DocumentMoniker": "C:\\Users\\zeynepkaya\\source\\repos\\kargo\\kargo\\whereismypackage.cs",
+              "RelativeDocumentMoniker": "kargo\\whereismypackage.cs",
+              "ToolTip": "C:\\Users\\zeynepkaya\\source\\repos\\kargo\\kargo\\whereismypackage.cs",
+              "RelativeToolTip": "kargo\\whereismypackage.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAALEAAAAYAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-06T21:11:37.376Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 33,
+              "Title": "whereismypackage.cs [Tasar\u0131m]",
+              "DocumentMoniker": "C:\\Users\\zeynepkaya\\source\\repos\\kargo\\kargo\\whereismypackage.cs",
+              "RelativeDocumentMoniker": "kargo\\whereismypackage.cs",
+              "ToolTip": "C:\\Users\\zeynepkaya\\source\\repos\\kargo\\kargo\\whereismypackage.cs [Tasar\u0131m]",
+              "RelativeToolTip": "kargo\\whereismypackage.cs [Tasar\u0131m]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-06T21:11:34.132Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
